@@ -1,0 +1,9 @@
+{
+  "description": "Toggle NordVPN in quick settings.\nThis extension depends on nordvpn CLI. Read the Docs: https://github.com/unaibenidorm/NordGnome#readme\n\nThis extension is not affiliated, funded, or in any way associated with NordVPN.\nTo Setup NordVPN, follow the official guide: https://support.nordvpn.com/hc/es/articles/20196094470929-Instalar-NordVPN-en-distribuciones-de-Linux",
+  "name": "NordGnome",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.nordvpn-toggle",
+  "url": "https://github.com/unaibenidorm/NordGnome",
+  "uuid": "nordgnome@unaibenidorm",
+  "version": 1
+}
