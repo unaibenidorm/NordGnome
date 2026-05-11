@@ -3,6 +3,8 @@
 > Toggle NordVPN directly from the GNOME Quick Settings panel, without leaving your desktop.
 
 ***
+<img width="361" height="342" alt="image" src="https://github.com/user-attachments/assets/41bbbd44-6880-4b17-8354-43777e5b380c" />
+
 
 ## ✨ Features
 
@@ -59,4 +61,4 @@ Once enabled, a toggle button will appear in the **Quick Settings** panel (top-r
 
 ## 📄 License
 
-This project is distributed under the same license as the original repository. See the `LICENSE` file for more details.
+This project is distributed under the same license as the WarpGnome repository. See the `LICENSE` file for more details.
